@@ -1,0 +1,1 @@
+Sitio estático hecho con Astro (SSG) y “islas” de React para la interactividad. Usa TypeScript, ESLint/Prettier y build con Vite. Componentes clave: botones/etiquetas y manejo de iconos SVG (p. ej., dark.svg) con soporte de modo oscuro. Se integra con Git/GitHub y CI/CD para linting y verificación automática. Enfocado en carga rápida, SEO y mantenimiento simple.
